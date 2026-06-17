@@ -122,61 +122,8 @@ npm start
 - Chat System for Faculty and Students
 
 # System Architecture
-┌───────────────────────────────────────────────────────┐
-│                    END USERS                          │
-├───────────────────────────┬───────────────────────────┤
-│          Student          │          Faculty          │
-└──────────────┬────────────┴────────────┬──────────────┘
-               │                         │
-               └─────────────┬───────────┘
-                             │
-                             ▼
-┌───────────────────────────────────────────────────────┐
-│                  REACT FRONTEND                       │
-│                                                       │
-│ • Login & Registration                                │
-│ • Project Dashboard                                   │
-│ • Project Search                                      │
-│ • Application Management                              │
-│ • Faculty Recommendation UI                           │
-│ • Match Score Visualization                           │
-└───────────────────────┬───────────────────────────────┘
-                        │ REST APIs
-                        ▼
-┌───────────────────────────────────────────────────────┐
-│                   FLASK BACKEND                       │
-├───────────────────────────────────────────────────────┤
-│ Authentication Module                                 │
-│ • Student Login                                       │
-│ • Faculty Login                                       │
-│                                                       │
-│ Project Management Module                             │
-│ • Create Project                                      │
-│ • View Projects                                       │
-│                                                       │
-│ Application Management Module                         │
-│ • Apply Project                                       │
-│ • Accept/Reject Applications                          │
-│                                                       │
-│ Matchmaking Engine                                    │
-│ • Skill Matching                                      │
-│ • Interest Matching                                   │
-│ • Match Score Calculation                             │
-│                                                       │
-│ Faculty Recommendation Engine                         │
-│ • Faculty Skill Analysis                              │
-│ • Research Interest Matching                          │
-└───────────────────────┬───────────────────────────────┘
-                        │ SQL Queries
-                        ▼
-┌───────────────────────────────────────────────────────┐
-│                    MYSQL DATABASE                     │
-├───────────────────────────────────────────────────────┤
-│ Students Table                                        │
-│ Faculty Table                                         │
-│ Projects Table                                        │
-│ Applications Table                                    │
-└───────────────────────────────────────────────────────┘
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/05c678fd-ac28-4153-a5d8-f6de186e1cea" />
+
 
 <img width="1920" height="1080" alt="Screenshot (292)" src="https://github.com/user-attachments/assets/90e629cc-05a4-49e3-a94f-f6e9b29be2d8" />
 
